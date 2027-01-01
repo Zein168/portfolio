@@ -22,18 +22,29 @@
   gap: 32px;
 }
 
-.navbar a,
-.language-button {
+.navbar a {
   color: inherit;
   font: inherit;
   font-size: 15px;
   text-decoration: none;
 }
 
-.language-button {
-  padding: 8px 0;
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  border: 1px solid #3dcfb6;
+  border-radius: 999px;
+}
+
+.language-switch__option {
+  padding: 0;
   border: 0;
   background: transparent;
+  color: #277366;
+  font: inherit;
+  font-size: 15px;
   cursor: pointer;
 }
 
@@ -53,7 +64,7 @@
   }
 
   .navbar a,
-  .language-button {
+  .language-switch__option {
     font-size: 12px;
   }
 }
