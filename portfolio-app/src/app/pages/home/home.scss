@@ -48,9 +48,39 @@
   cursor: pointer;
 }
 
-.navbar__name {
+.navbar__identity {
+  display: flex;
+  align-items: center;
   font-weight: 700 !important;
   letter-spacing: 0.04em;
+}
+
+.navbar__monogram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  color: #3dcfb6;
+  line-height: 1;
+}
+
+.navbar__monogram-n {
+  font-size: 24px;
+}
+
+.navbar__monogram-z {
+  margin-bottom: -4px;
+  transform: rotate(-90deg) scale(0.84);
+  transform-origin: center;
+  font-size: 25px;
+  margin-right: 2px;
+}
+
+.navbar__name {
+  font-size: 13px !important;
+  line-height: 1.2;
 }
 
 @media (max-width: 640px) {
