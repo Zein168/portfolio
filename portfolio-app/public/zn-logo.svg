@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <style>
+    .monogram,
+    .logo-name {
+      transition: fill 180ms ease, stroke 180ms ease, filter 180ms ease;
+    }
+
+    svg:hover .monogram,
+    svg:hover .logo-name {
+      fill: transparent;
+      stroke: #3DCFB6;
+      stroke-width: 3;
+      stroke-linejoin: round;
+      filter: drop-shadow(0 0 6px #3DCFB6);
+    }
+  </style>
+
+  <g class="monogram" fill="#52D6A8">
+    <rect x="80" y="75" width="160" height="22" />
+    <polygon points="80,115 155,115 155,135 110,190 155,190 155,212 80,212 80,192 125,137 80,137" />
+    <polygon points="168,212 168,115 188,115 220,175 220,75 240,75 240,212 220,212 188,152 188,212" />
+  </g>
+
+  <g class="logo-name" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="68" letter-spacing="-1">
+    <text x="275" y="138">Zein</text>
+    <text x="275" y="208">Natfaji</text>
+  </g>
+</svg>
